@@ -1,0 +1,1 @@
+"""Databazova vrstva (SQLAlchemy)."""

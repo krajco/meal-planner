@@ -1,0 +1,65 @@
+# Whitelist: ignoruj vsetko v koreni a povol iba subory/adresare projektu.
+# Chrani pred cudzimi skrytymi priecinkami v domovskom adresari.
+/*
+!/backend/
+!/frontend/
+!/data/
+!/scripts/
+!/.github/
+!/.claude/
+/.claude/*
+!/.claude/agents/
+!/.claude/skills/
+!/.gitignore
+!/.env.example
+!/.dockerignore
+!/docker-compose.yml
+!/README.md
+!/SPEC.md
+!/CLAUDE.md
+!/PLAN.md
+
+# Tajomstva a prostredie
+.env
+.env.*
+!.env.example
+
+# Cudzie skryte priecinky a subory (poistka aj mimo whitelistu)
+.cache/
+.config/
+.npm/
+.npm-global/
+.ssh/
+.gitconfig
+
+# Lokalne subory nastroja Claude
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+coverage/
+
+# Databazy
+*.sqlite
+*.sqlite3
+*.db
+data/*.db
+data/db/
+
+# Exporty mozu obsahovat osobne udaje
+data/xml/exports/*
+!data/xml/exports/.gitkeep
+
+# Editory, OS, logy
+.DS_Store
+.idea/
+.vscode/
+*.log
