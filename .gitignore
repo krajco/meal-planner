@@ -63,3 +63,6 @@ data/xml/exports/*
 .idea/
 .vscode/
 *.log
+
+# Lokálne seed hodnoty s osobnými údajmi (adresa), nikdy do Gitu
+data/seed/local/

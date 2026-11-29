@@ -1,0 +1,187 @@
+.settings-page {
+  max-width: 44rem;
+  min-width: 0;
+  padding: var(--space-3);
+}
+
+.settings-form {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: var(--space-3);
+  margin-bottom: var(--space-4);
+  min-width: 0;
+}
+
+.settings-form fieldset {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  margin: 0 0 var(--space-3);
+  padding: var(--space-3);
+  min-width: 0;
+}
+
+.settings-form legend {
+  padding: 0 var(--space-2);
+  font-weight: 600;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: var(--space-3);
+  min-width: 0;
+}
+
+.settings-field label {
+  font-weight: 600;
+}
+
+.settings-form input[type="text"],
+.settings-form select,
+.settings-form textarea {
+  width: 100%;
+  max-width: 100%;
+  min-height: var(--touch-min);
+  padding: var(--space-2) var(--space-3);
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius);
+}
+
+.settings-form textarea {
+  resize: vertical;
+}
+
+.settings-form [aria-invalid="true"] {
+  border: 2px solid var(--color-error);
+}
+
+.settings-hint,
+.settings-meta,
+.settings-counter {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.settings-counter {
+  text-align: right;
+}
+
+.settings-check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-min);
+}
+
+.settings-check input {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: none;
+}
+
+.settings-info,
+.settings-success,
+.settings-error,
+.settings-field-error {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  overflow-wrap: anywhere;
+}
+
+.settings-info {
+  background: var(--color-warning-soft);
+  color: var(--color-warning);
+  border: 1px solid var(--color-warning);
+}
+
+.settings-success {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+}
+
+.settings-error,
+.settings-field-error {
+  background: var(--color-error-soft);
+  color: var(--color-error);
+  border: 1px solid var(--color-error);
+}
+
+.settings-field-error {
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+}
+
+.settings-info svg,
+.settings-success svg,
+.settings-error svg,
+.settings-field-error svg {
+  flex: none;
+  margin-top: 0.2rem;
+}
+
+.settings-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.settings-page button {
+  min-height: var(--touch-min);
+  min-width: var(--touch-min);
+  padding: var(--space-2) var(--space-4);
+  font: inherit;
+  font-weight: 600;
+  color: var(--color-primary-contrast);
+  background: var(--color-primary);
+  border: 0;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.settings-page button:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.settings-spin {
+  animation: settings-spin 1s linear infinite;
+  vertical-align: middle;
+}
+
+@keyframes settings-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-spin {
+    animation: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .settings-page {
+    padding: var(--space-2);
+  }
+  .settings-form {
+    padding: var(--space-2);
+  }
+  .settings-form fieldset {
+    padding: var(--space-2);
+  }
+}

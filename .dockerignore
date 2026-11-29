@@ -20,3 +20,5 @@ __pycache__
 *.pyc
 .pytest_cache
 data/xml/exports/*
+# Lokálne seed údaje (napr. adresa používateľa) nesmú skončiť v image
+data/seed/local
