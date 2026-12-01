@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "date": "2026-12-01",
   "recipes": [
     {
@@ -60,7 +60,8 @@
         },
         {
           "name": "Soľ a čierne korenie",
-          "quantity": null
+          "quantity": "podľa chuti",
+          "quantity_note": "Zdroj množstvo neuviedol."
         }
       ],
       "instructions": [
@@ -70,7 +71,13 @@
         "Zmiešaj sójovú omáčku, sezamový olej, med, šťavu z limetky, nastrúhaný zvyšný zázvor, pretlačený cesnak a chilli.",
         "Uhorku nakrájaj na polmesiačiky, paradajky na polovice. Pridaj koriander a zelenú časť jarnej cibuľky, premiešaj s časťou zálievky.",
         "Kuracie mäso nakrájaj na plátky a podávaj s ryžou, šalátom a zvyšnou zálievkou."
-      ]
+      ],
+      "meal_type": "Obed",
+      "prep_time_minutes": 0,
+      "cook_time_minutes": 0,
+      "total_time_minutes": 0,
+      "difficulty": "Neznáma",
+      "cuisine": "Ázijská"
     },
     {
       "name": "Pečený cviklový tart s kozím syrom, vlašskými orechmi a tymianom",
@@ -118,7 +125,8 @@
         },
         {
           "name": "Soľ a čierne korenie",
-          "quantity": null
+          "quantity": "podľa chuti",
+          "quantity_note": "Zdroj množstvo neuviedol."
         }
       ],
       "instructions": [
@@ -128,7 +136,13 @@
         "Na stred rozotri rozdrobený kozí syr, pridaj upečenú cviklu a tenké plátky červenej cibule.",
         "Peč ďalších 15–18 minút, kým okraje cesta zhnednú a budú chrumkavé.",
         "Orechy krátko nasucho opraž. Balzamikový ocot premiešaj s medom, tart ním pokvapkaj a tesne pred podávaním pridaj rukolu a orechy."
-      ]
+      ],
+      "meal_type": "Iné",
+      "prep_time_minutes": 0,
+      "cook_time_minutes": 0,
+      "total_time_minutes": 0,
+      "difficulty": "Neznáma",
+      "cuisine": "Európska"
     },
     {
       "name": "Grilovaný halloumi kuskus s pečeným hroznom, uhorkou a mätou",
@@ -176,7 +190,8 @@
         },
         {
           "name": "Soľ a čierne korenie",
-          "quantity": null
+          "quantity": "podľa chuti",
+          "quantity_note": "Zdroj množstvo neuviedol."
         }
       ],
       "instructions": [
@@ -186,7 +201,13 @@
         "Zmiešaj šťavu z citróna, med a zvyšný olivový olej.",
         "Kuskus premiešaj s nakrájanou uhorkou, rukolou, mätou, pečeným hroznom a nasekanými pistáciami.",
         "Navrch polož teplý halloumi a pokvapkaj citrónovo-medovou zálievkou."
-      ]
+      ],
+      "meal_type": "Iné",
+      "prep_time_minutes": 0,
+      "cook_time_minutes": 0,
+      "total_time_minutes": 0,
+      "difficulty": "Neznáma",
+      "cuisine": "Stredomorská"
     },
     {
       "name": "Basque cheesecake – krémový pečený koláč s tmavým povrchom",
@@ -227,7 +248,13 @@
         "Prilej smotanu, pridaj múku, vanilkový extrakt a štipku soli. Premiešaj len do spojenia.",
         "Cesto nalej do formy a peč 45–50 minút, kým vrch výrazne stmavne až skaramelizuje a stred sa ešte mierne chveje.",
         "Koláč nechaj úplne vychladnúť vo forme. Potom ho daj aspoň na 6 hodín do chladničky; najlepšie sa krája po celonočnom vychladení."
-      ]
+      ],
+      "meal_type": "Olovrant",
+      "prep_time_minutes": 0,
+      "cook_time_minutes": 0,
+      "total_time_minutes": 0,
+      "difficulty": "Neznáma",
+      "cuisine": "Baskická"
     }
   ]
 }
