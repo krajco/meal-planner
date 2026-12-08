@@ -1,0 +1,249 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-08",
+  "recipes": [
+    {
+      "name": "Hovädzie kofty s bulgurom a citrónovým bylinkovým jogurtom",
+      "meal_type": "Obed",
+      "servings": 5,
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 40,
+      "difficulty": "Stredná",
+      "cuisine": "Blízkovýchodná",
+      "ingredients": [
+        {
+          "name": "Mleté hovädzie mäso",
+          "quantity": "800 g"
+        },
+        {
+          "name": "Bulgur",
+          "quantity": "300 g"
+        },
+        {
+          "name": "Červená cibuľa",
+          "quantity": "150 g"
+        },
+        {
+          "name": "Petržlenová vňať",
+          "quantity": "20 g"
+        },
+        {
+          "name": "Cesnak",
+          "quantity": "12 g"
+        },
+        {
+          "name": "Mletá rímska rasca",
+          "quantity": "4 g"
+        },
+        {
+          "name": "Mletý koriander",
+          "quantity": "3 g"
+        },
+        {
+          "name": "Sladká paprika",
+          "quantity": "4 g"
+        },
+        {
+          "name": "Grécky jogurt",
+          "quantity": "250 g"
+        },
+        {
+          "name": "Uhorka",
+          "quantity": "1 ks"
+        },
+        {
+          "name": "Citrón",
+          "quantity": "1 ks"
+        },
+        {
+          "name": "Olivový olej",
+          "quantity": "25 ml"
+        },
+        {
+          "name": "Soľ a čierne korenie",
+          "quantity": "podľa chuti",
+          "quantity_note": "Zdroj množstvo neuviedol."
+        }
+      ],
+      "instructions": [
+        "Bulgur prepláchni, zalej približne 450 ml vriacej osolenej vody, prikry a nechaj 12–15 minút napučať.",
+        "Mäso premiešaj s najemno nastrúhanou polovicou cibule, polovicou cesnaku, rascou, koriandrom, paprikou, polovicou petržlenovej vňate, soľou a korením.",
+        "Vytvaruj 10–12 podlhovastých koft. Potri ich trochou oleja.",
+        "Na rozpálenej panvici alebo grilovacej panvici opeč kofty zo všetkých strán približne 8–10 minút; v strede musia byť dôkladne prepečené.",
+        "Jogurt zmiešaj s nastrúhanou uhorkou, zvyšným cesnakom, citrónovou šťavou a zvyšnou petržlenovou vňaťou.",
+        "Bulgur prekypri vidličkou, pokvapkaj zvyšným olejom a podávaj s koftami a jogurtovou omáčkou."
+      ]
+    },
+    {
+      "name": "Krémová polenta s pečenými šampiňónmi, šalviou a parmezánom",
+      "meal_type": "Iné",
+      "servings": 5,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "total_time_minutes": 45,
+      "difficulty": "Ľahká",
+      "cuisine": "Talianska",
+      "ingredients": [
+        {
+          "name": "Kukuričná polenta",
+          "quantity": "300 g"
+        },
+        {
+          "name": "Šampiňóny",
+          "quantity": "700 g"
+        },
+        {
+          "name": "Parmezán",
+          "quantity": "100 g"
+        },
+        {
+          "name": "Mlieko",
+          "quantity": "500 ml"
+        },
+        {
+          "name": "Zeleninový vývar",
+          "quantity": "800 ml"
+        },
+        {
+          "name": "Maslo",
+          "quantity": "50 g"
+        },
+        {
+          "name": "Cibuľa",
+          "quantity": "120 g"
+        },
+        {
+          "name": "Cesnak",
+          "quantity": "8 g"
+        },
+        {
+          "name": "Čerstvá šalvia",
+          "quantity": "5 g"
+        },
+        {
+          "name": "Olivový olej",
+          "quantity": "20 ml"
+        },
+        {
+          "name": "Soľ a čierne korenie",
+          "quantity": "podľa chuti",
+          "quantity_note": "Zdroj množstvo neuviedol."
+        }
+      ],
+      "instructions": [
+        "Rúru rozohrej na 210 °C. Šampiňóny očisti, väčšie prekroj a premiešaj s olejom, nasekaným cesnakom, šalviou, soľou a korením.",
+        "Huby rozlož na plech a peč 18–22 minút, kým zhnednú a odparí sa väčšina tekutiny.",
+        "Cibuľu nadrobno nakrájaj a na polovici masla ju pomaly opeč dosklovita.",
+        "Prilej vývar a mlieko, priveď tesne pod bod varu a za stáleho miešania pomaly prisypávaj polentu.",
+        "Var podľa typu polenty 5–20 minút, kým zhustne a zmäkne. Vmiešaj zvyšné maslo a približne dve tretiny najemno nastrúhaného parmezánu.",
+        "Polentu rozdeľ na taniere, pridaj pečené huby a posyp zvyšným parmezánom."
+      ]
+    },
+    {
+      "name": "Zapečené gnocchi s brokolicou, gorgonzolou a vlašskými orechmi",
+      "meal_type": "Iné",
+      "servings": 5,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 40,
+      "difficulty": "Ľahká",
+      "cuisine": "Talianska",
+      "ingredients": [
+        {
+          "name": "Zemiakové gnocchi",
+          "quantity": "800 g"
+        },
+        {
+          "name": "Brokolica",
+          "quantity": "500 g"
+        },
+        {
+          "name": "Gorgonzola",
+          "quantity": "150 g"
+        },
+        {
+          "name": "Smotana na varenie",
+          "quantity": "200 ml"
+        },
+        {
+          "name": "Vlašské orechy",
+          "quantity": "50 g"
+        },
+        {
+          "name": "Citrón",
+          "quantity": "1/2 ks"
+        },
+        {
+          "name": "Tymián",
+          "quantity": "2 g"
+        },
+        {
+          "name": "Olivový olej",
+          "quantity": "10 ml"
+        },
+        {
+          "name": "Soľ a čierne korenie",
+          "quantity": "podľa chuti",
+          "quantity_note": "Zdroj množstvo neuviedol."
+        }
+      ],
+      "instructions": [
+        "Rúru rozohrej na 200 °C. Brokolicu rozdeľ na malé ružičky a povar 3 minúty v osolenej vode; sceď.",
+        "Gnocchi uvar podľa návodu, zvyčajne 2–3 minúty alebo do vyplávania, a sceď.",
+        "V hrnci zohrej smotanu s rozdrobenou gorgonzolou, tymianom a trochou citrónovej kôry. Miešaj, kým sa syr rozpustí; dochuť korením.",
+        "Gnocchi a brokolicu premiešaj s omáčkou, prelož do zapekacej misy a pokvapkaj olejom.",
+        "Peč 12–15 minút, kým povrch jemne zozlátne. Orechy nasucho krátko opraž a nasekaj.",
+        "Pred podávaním posyp orechmi a pridaj pár kvapiek citrónovej šťavy."
+      ]
+    },
+    {
+      "name": "Pečené hrušky s medom, ricottou a vlašskými orechmi",
+      "meal_type": "Olovrant",
+      "servings": 6,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 35,
+      "difficulty": "Ľahká",
+      "cuisine": "Talianska",
+      "ingredients": [
+        {
+          "name": "Hrušky",
+          "quantity": "6 ks"
+        },
+        {
+          "name": "Ricotta",
+          "quantity": "250 g"
+        },
+        {
+          "name": "Med",
+          "quantity": "45 g"
+        },
+        {
+          "name": "Vlašské orechy",
+          "quantity": "60 g"
+        },
+        {
+          "name": "Citrón",
+          "quantity": "1/2 ks"
+        },
+        {
+          "name": "Mletá škorica",
+          "quantity": "2 g"
+        },
+        {
+          "name": "Vanilkový extrakt",
+          "quantity": "3 ml"
+        }
+      ],
+      "instructions": [
+        "Rúru rozohrej na 190 °C. Hrušky rozpoľ, odstráň jadrovníky a poukladaj reznou stranou nahor do menšej zapekacej misy.",
+        "Pokvapkaj ich citrónovou šťavou, polovicou medu a posyp škoricou.",
+        "Peč 20–25 minút podľa zrelosti, kým zmäknú, ale držia tvar.",
+        "Ricottu premiešaj s vanilkou a zvyšným medom.",
+        "Orechy krátko nasucho opraž a nahrubo nasekaj.",
+        "Teplé hrušky podávaj s ricottou a orechmi; podľa chuti pridaj trochu výpeku z misy."
+      ]
+    }
+  ]
+}
