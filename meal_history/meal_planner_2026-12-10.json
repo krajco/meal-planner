@@ -1,0 +1,81 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-10",
+  "history_check": {
+    "status": "partial",
+    "sources": [
+      "GitHub meal_history/meal_planner_2026-12-01.json",
+      "GitHub meal_history/meal_planner_2026-12-08.json",
+      "Gmail sent newsletters dated 2026-11-22, 2026-11-23, 2026-11-26 and 2026-12-09"
+    ],
+    "note": "Not every day in the preceding 30 days has a complete archived menu."
+  },
+  "recipes": [
+    {
+      "name": "Morčacie rezne v chrumkavej strúhanke so zelerovo-zemiakovou kašou a dusenou červenou kapustou",
+      "meal_type": "Obed",
+      "servings": 5,
+      "cuisine": "Slovenská / stredoeurópska",
+      "main_ingredients": [
+        "morčacie prsia",
+        "zemiaky",
+        "zeler",
+        "červená kapusta",
+        "jablko"
+      ],
+      "technique": "panvové opekanie, varenie a dusenie"
+    },
+    {
+      "name": "Pečené bataty plnené čiernou fazuľou a kukuricou s limetkovým jogurtom",
+      "meal_type": "Hlavné jedlo",
+      "servings": 5,
+      "cuisine": "Mexická inšpirácia",
+      "main_ingredients": [
+        "bataty",
+        "čierna fazuľa",
+        "kukurica",
+        "grécky jogurt",
+        "limetka"
+      ],
+      "technique": "pečenie a krátke restovanie"
+    },
+    {
+      "name": "Vlažný šalát z jačmenných krúp, pečenej tekvice, kelu a fety",
+      "meal_type": "Hlavné jedlo",
+      "servings": 5,
+      "cuisine": "Stredoeurópsky sezónny štýl",
+      "main_ingredients": [
+        "jačmenné krúpy",
+        "tekvica hokkaido",
+        "kel",
+        "feta",
+        "vlašské orechy"
+      ],
+      "technique": "varenie, pečenie a miešanie"
+    },
+    {
+      "name": "Pomarančovo-mandľový koláč s krupicou",
+      "meal_type": "Dezert",
+      "servings": 10,
+      "cuisine": "Stredomorská inšpirácia",
+      "main_ingredients": [
+        "pomaranče",
+        "krupica",
+        "mandle",
+        "vajcia",
+        "jogurt"
+      ],
+      "technique": "varenie pomaranča, mixovanie a pečenie"
+    }
+  ],
+  "pricing_note": "Ingredient costs and package basket are explicitly approximate estimates. Current comparable full-basket prices for Lidl, Tesco and BILLA were not verified. Some Wolt category-list prices were displayed, but individual product pages were not verified.",
+  "wolt_note": "Every ingredient in the newsletter has a Wolt navigation link with a search phrase. These are category/store-entry links, not direct product links.",
+  "email": {
+    "to": [
+      "patokrajc@gmail.com"
+    ],
+    "subject": "🌿 Denné recepty a nákupný plán – 10. 12. 2026",
+    "sent": true,
+    "thread_id": "1a25f29aecaad9ab"
+  }
+}
