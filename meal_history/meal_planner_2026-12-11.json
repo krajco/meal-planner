@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-11",
+  "history_check": {
+    "status": "partial",
+    "sources": [
+      "GitHub meal_history/meal_planner_2026-12-01.json",
+      "GitHub meal_history/meal_planner_2026-12-08.json",
+      "GitHub meal_history/meal_planner_2026-12-10.json",
+      "Gmail sent newsletters dated 2026-12-09 and 2026-12-10"
+    ],
+    "note": "Nie každý deň predchádzajúcich 30 dní má dostupný kompletný záznam."
+  },
+  "recipes": [
+    {
+      "name": "Kuracie cacciatore so šampiňónmi, olivami a zemiakovou kašou",
+      "meal_type": "Mäsový obed",
+      "servings": 5,
+      "cuisine": "Talianska domáca kuchyňa",
+      "main_ingredients": [
+        "kuracie stehná",
+        "zemiaky",
+        "šampiňóny",
+        "paprika",
+        "passata",
+        "olivy"
+      ],
+      "technique": "panvové opekanie, dusenie a varenie"
+    },
+    {
+      "name": "Slaný pórkový koláč s kozím syrom a tymianom",
+      "meal_type": "Vegetariánske hlavné jedlo",
+      "servings": 5,
+      "cuisine": "Francúzska inšpirácia",
+      "main_ingredients": [
+        "pór",
+        "kozí syr",
+        "lístkové cesto",
+        "vajcia",
+        "smotana"
+      ],
+      "technique": "restovanie a pečenie"
+    },
+    {
+      "name": "Špenátovo-ricottové palacinky s citrónovým parmezánom",
+      "meal_type": "Vegetariánske hlavné jedlo",
+      "servings": 5,
+      "cuisine": "Talianska inšpirácia",
+      "main_ingredients": [
+        "čerstvý špenát",
+        "ricotta",
+        "parmezán",
+        "múka",
+        "mlieko",
+        "vajcia"
+      ],
+      "technique": "miešanie, panvové opekanie a krátke zapekanie"
+    },
+    {
+      "name": "Ryžový nákyp s pečenými slivkami a škoricou",
+      "meal_type": "Dezert",
+      "servings": 5,
+      "cuisine": "Stredoeurópska domáca kuchyňa",
+      "main_ingredients": [
+        "guľatozrnná ryža",
+        "mlieko",
+        "slivky",
+        "cukor",
+        "škorica"
+      ],
+      "technique": "varenie a pečenie"
+    }
+  ],
+  "pricing_note": "Ingrediencie a celkové náklady sú orientačné odhady; kompletné košíky Lidl/Tesco/BILLA neboli overené. Overené porovnanie akciovej ceny zemiakov: BILLA 0,658 €/kg (9.–15.12.2026), Tesco 0,69 €/kg (7.–15.12.2026), Lidl 0,699 €/kg (7.–13.12.2026).",
+  "wolt_note": "Pri každej ingrediencii je navigačný odkaz na BILLA Saratovská na Wolte a presný výraz na ručné vyhľadanie; nejde o produktové URL a ceny ani dostupnosť produktov neboli overené.",
+  "email": {
+    "to": [
+      "patokrajc@gmail.com"
+    ],
+    "subject": "🌿 Denné recepty a nákupný plán – 11. 12. 2026",
+    "sent": true,
+    "gmail_message_id": "1a2644f10cc5cd76",
+    "thread_id": "1a2644f10cc5cd76"
+  },
+  "archive_note": "Záznam vytvorený po úspešnom odoslaní e-mailu."
+}
