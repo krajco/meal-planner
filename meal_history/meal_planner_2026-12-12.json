@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-12",
+  "history_check": {
+    "status": "partial",
+    "sources": [
+      "GitHub meal_history/meal_planner_2026-12-08.json",
+      "GitHub meal_history/meal_planner_2026-12-10.json",
+      "GitHub meal_history/meal_planner_2026-12-11.json",
+      "Gmail sent newsletter 2026-12-01",
+      "Gmail sent newsletter 2026-11-25",
+      "Gmail sent newsletter 2026-12-12"
+    ],
+    "note": "Nie každý deň predchádzajúcich 30 dní má dostupný kompletný záznam; kontrola je čiastočná."
+  },
+  "recipes": [
+    {
+      "name": "Bravčové rezančeky na sezame s jazmínovou ryžou a rýchlou uhorkou",
+      "meal_type": "Mäsový obed",
+      "servings": 5,
+      "cuisine": "Východoázijská inšpirácia",
+      "main_ingredients": [
+        "bravčové mäso",
+        "jazmínová ryža",
+        "uhorka",
+        "mrkva",
+        "jarná cibuľka",
+        "sójová omáčka",
+        "sezam"
+      ],
+      "technique": "rýchle panvové restovanie a varenie ryže"
+    },
+    {
+      "name": "Pečený baklažán s paradajkovou omáčkou, mozzarellou a bylinkovým kuskusom",
+      "meal_type": "Vegetariánske hlavné jedlo",
+      "servings": 5,
+      "cuisine": "Talianska inšpirácia",
+      "main_ingredients": [
+        "baklažán",
+        "passata",
+        "mozzarella",
+        "kuskus",
+        "bazalka"
+      ],
+      "technique": "pečenie, krátke dusenie omáčky a naparovanie kuskusu"
+    },
+    {
+      "name": "Sezamové tofu rezance s pak choi a arašidovo-limetkovou omáčkou",
+      "meal_type": "Prevažne rastlinné hlavné jedlo",
+      "servings": 5,
+      "cuisine": "Ázijská fúzia",
+      "main_ingredients": [
+        "tofu",
+        "rezance",
+        "pak choi",
+        "paprika",
+        "mrkva",
+        "arašidové maslo",
+        "limetka"
+      ],
+      "technique": "panvové opekanie a miešanie s rezancami"
+    },
+    {
+      "name": "Kakaovo-banánové ovsené rezy s vlašskými orechmi",
+      "meal_type": "Dezert",
+      "servings": 8,
+      "cuisine": "Domáca moderná kuchyňa",
+      "main_ingredients": [
+        "banány",
+        "ovsené vločky",
+        "kakao",
+        "vajcia",
+        "jogurt",
+        "vlašské orechy"
+      ],
+      "technique": "miešanie a pečenie"
+    }
+  ],
+  "pricing_note": "Jednotkové ceny a nákup balení sú neoverené orientačné odhady. Celkové porovnateľné košíky Lidl/Tesco/BILLA neboli overené; preto nebol uvedený víťaz ani presné súčty predajní.",
+  "wolt_note": "Pri každej ingrediencii je navigačný odkaz na lokálnu stránku Wolt Bratislava-Dúbravka s vyhľadávacím výrazom. Nejde o individuálne produktové URL; ceny a dostupnosť produktov neboli overené.",
+  "email": {
+    "to": [
+      "patokraj@gmail.com"
+    ],
+    "subject": "🌿 Denné recepty a nákupný plán – 12. 12. 2026",
+    "sent": true,
+    "gmail_message_id": "1a2696f2d8a456a0",
+    "thread_id": "1a2696f2d8a456a0",
+    "verified_sent_label": true
+  },
+  "archive_note": "Záznam vytvorený po úspešnom odoslaní a následnom načítaní správy z priečinka SENT."
+}
