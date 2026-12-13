@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-13",
+  "history_check": "partial",
+  "history_sources": [
+    "Gmail sent newsletters 2026-12-09",
+    "Gmail sent newsletters 2026-12-10",
+    "Gmail sent newsletters 2026-12-11",
+    "GitHub meal_history/meal_planner_2026-12-08.json"
+  ],
+  "recipes": [
+    {
+      "name": "Bravčová panenka s jablkovo-horčicovou omáčkou a pečenou koreňovou zeleninou",
+      "meal_type": "Obed",
+      "servings": 5,
+      "main_ingredients": [
+        "bravčová panenka",
+        "mrkva",
+        "petržlen",
+        "zemiaky",
+        "jablká",
+        "dijonská horčica",
+        "smotana"
+      ],
+      "cuisine": "Európska domáca kuchyňa",
+      "technique": "opekanie a dopečenie v rúre; pečenie koreňovej zeleniny"
+    },
+    {
+      "name": "Chrumkavé tofu v sezamovej kruste s ryžou a uhorkovým šalátom",
+      "meal_type": "Večera",
+      "servings": 5,
+      "main_ingredients": [
+        "tofu",
+        "jazmínová ryža",
+        "uhorka",
+        "mrkva",
+        "sezam",
+        "sójová omáčka"
+      ],
+      "cuisine": "Východoázijský štýl",
+      "technique": "opekanie tofu v škrobe; rýchly šalát"
+    },
+    {
+      "name": "Zapečené plnené cestovinové mušle so špenátom a ricottou",
+      "meal_type": "Vegetariánske jedlo",
+      "servings": 5,
+      "main_ingredients": [
+        "conchiglioni",
+        "ricotta",
+        "čerstvý špenát",
+        "passata",
+        "mozzarella",
+        "parmezán"
+      ],
+      "cuisine": "Talianska",
+      "technique": "plnenie a zapekanie"
+    },
+    {
+      "name": "Jablkový crumble s ovsenou a lieskovoorieškovou posýpkou",
+      "meal_type": "Dezert",
+      "servings": 6,
+      "main_ingredients": [
+        "jablká",
+        "ovsené vločky",
+        "lieskové orechy",
+        "maslo",
+        "múka"
+      ],
+      "cuisine": "Britská domáca",
+      "technique": "pečenie crumble"
+    }
+  ],
+  "email": {
+    "to": [
+      "patokrajc@gmail.com"
+    ],
+    "subject": "🌿 Denné recepty a nákupný plán – 13. 12. 2026",
+    "sent": true
+  }
+}
