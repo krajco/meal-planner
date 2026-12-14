@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-14",
+  "history_check": {
+    "status": "partial",
+    "sources": [
+      "Gmail sent newsletters 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13",
+      "GitHub meal_history/meal_planner_2026-12-01.json",
+      "GitHub meal_history/meal_planner_2026-12-08.json",
+      "GitHub meal_history/meal_planner_2026-12-10.json",
+      "GitHub meal_history/meal_planner_2026-12-11.json",
+      "GitHub meal_history/meal_planner_2026-12-12.json",
+      "GitHub meal_history/meal_planner_2026-12-13.json"
+    ],
+    "note": "Nie každý deň v posledných 30 dňoch má kompletný záznam; kontrola je čiastočná. Dnešný hovädzí obed sa líši od hovädzích koft z 8.12. a menu sa vyhýba jedlám z posledných dní."
+  },
+  "recipes": [
+    {
+      "name": "Hovädzie ragú na červenom víne so zemiakovým pyré",
+      "meal_type": "Mäsový obed",
+      "servings": 5,
+      "main_ingredients": [
+        "hovädzie plece",
+        "mrkva",
+        "zeler",
+        "červené víno",
+        "zemiaky"
+      ],
+      "cuisine": "Stredoeurópska / európska domáca kuchyňa",
+      "technique": "prudké opekanie mäsa a dlhé pomalé dusenie; varenie a roztláčanie pyré"
+    },
+    {
+      "name": "Zemiakové rösti s krémovým šampiňónovým ragú",
+      "meal_type": "Vegetariánske jedlo",
+      "servings": 5,
+      "main_ingredients": [
+        "zemiaky",
+        "šampiňóny",
+        "vajcia",
+        "kyslá smotana"
+      ],
+      "cuisine": "Stredoeurópska domáca kuchyňa",
+      "technique": "strúhanie, panvicové opekanie placiek a príprava krémovej hubovej omáčky"
+    },
+    {
+      "name": "Japonské kapustové placky okonomiyaki so sezamovou omáčkou",
+      "meal_type": "Vegetariánske jedlo",
+      "servings": 5,
+      "main_ingredients": [
+        "biela kapusta",
+        "mrkva",
+        "vajcia",
+        "múka",
+        "sójová omáčka",
+        "sezam"
+      ],
+      "cuisine": "Japonská",
+      "technique": "miešanie cesta a panvicové opekanie"
+    },
+    {
+      "name": "Nepečené kakaovo-tahini tyčinky s datľami a orechmi",
+      "meal_type": "Rastlinný dezert",
+      "servings": 10,
+      "main_ingredients": [
+        "datle",
+        "ovsené vločky",
+        "tahini",
+        "kakao",
+        "vlašské orechy"
+      ],
+      "cuisine": "Moderná domáca kuchyňa",
+      "technique": "mixovanie, tvarovanie a chladenie bez pečenia"
+    }
+  ],
+  "pricing_note": "Všetky ceny surovín, spotrebovaných množstiev a celých balení sú neoverené orientačné odhady. Celkové porovnateľné košíky Lidl/Tesco/BILLA neboli overené.",
+  "wolt_note": "Pri každej ingrediencii je vložený odkaz na overenú lokálnu kategóriu potravín Wolt Bratislava-Dúbravka s presným hľadaným výrazom. Nejde o individuálne produktové URL a neboli potvrdené ceny ani dostupnosť jednotlivých produktov.",
+  "email": {
+    "to": [
+      "patokraj@gmail.com"
+    ],
+    "subject": "🌿 Denné recepty a nákupný plán – 14. 12. 2026",
+    "sent": true,
+    "gmail_message_id": "1a2739ebec6a3889",
+    "thread_id": "1a2739ebec6a3889",
+    "verified_sent_label": true,
+    "sent_at": "2026-12-14T08:15:13Z"
+  }
+}
