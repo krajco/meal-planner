@@ -1,0 +1,79 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-15",
+  "history_check": {
+    "status": "partial",
+    "sources": [
+      "Gmail sent newsletters 2026-12-10, 2026-12-11, 2026-12-13, 2026-12-14",
+      "GitHub meal_history/meal_planner_2026-12-13.json",
+      "GitHub meal_history/meal_planner_2026-12-14.json"
+    ],
+    "note": "Nie je dostupný úplný 30-dňový archív. Kontrola je čiastočná; v dostupných záznamoch sa nachádzali morčacie rezne, kuracie cacciatore, bravčová panenka, hovädzie ragú, tofu, plnené cestovinové mušle, rösti, okonomiyaki a datľovo-tahini tyčinky."
+  },
+  "recipes": [
+    {
+      "name": "Morčacie plnené papriky s paradajkovou ryžou",
+      "meal_type": "Mäsový obed",
+      "servings": 5,
+      "main_ingredients": [
+        "morčacie mleté mäso",
+        "paprika",
+        "ryža",
+        "passata"
+      ],
+      "cuisine": "Stredomorský domáci štýl",
+      "technique": "opekanie a pečenie plnených paprík"
+    },
+    {
+      "name": "Pohánkové galettes s pečenou cviklou, kozím syrom a vlašskými orechmi",
+      "meal_type": "Vegetariánske jedlo",
+      "servings": 5,
+      "main_ingredients": [
+        "pohánková múka",
+        "cvikla",
+        "kozí syr",
+        "vlašské orechy"
+      ],
+      "cuisine": "Francúzsky inšpirované",
+      "technique": "pečenie koreňovej zeleniny a panvicové placky"
+    },
+    {
+      "name": "Jednohrncové orzo s artičokmi, hráškom, olivami a fetou",
+      "meal_type": "Vegetariánske jedlo",
+      "servings": 5,
+      "main_ingredients": [
+        "orzo",
+        "artičoky",
+        "hrášok",
+        "olivy",
+        "feta"
+      ],
+      "cuisine": "Grécko-stredomorský štýl",
+      "technique": "jednohrncové varenie"
+    },
+    {
+      "name": "Čokoládovo-pomarančový koláč s olivovým olejom",
+      "meal_type": "Dezert",
+      "servings": 10,
+      "main_ingredients": [
+        "kakao",
+        "pomaranče",
+        "olivový olej",
+        "vajcia"
+      ],
+      "cuisine": "Moderná domáca kuchyňa",
+      "technique": "pečenie treného cesta"
+    }
+  ],
+  "pricing_note": "Orientačné neoverené odhady: spotrebované suroviny približne 30,60 €, nákup celých balení približne 63,00 €. Aktuálne porovnateľné košíky Lidl/Tesco/BILLA sa nepodarilo overiť.",
+  "wolt_note": "Pri každej ingrediencii je odkaz na overenú lokálnu kategóriu potravín Wolt Dúbravka a presný výraz na vyhľadanie; nejde o produktové odkazy a ceny ani dostupnosť neboli potvrdené.",
+  "email": {
+    "to": [
+      "patokraj@gmail.com"
+    ],
+    "subject": "🌿 Denné recepty a nákupný plán – 15. 12. 2026",
+    "sent": true,
+    "gmail_message_id": "1a278c4a00ebc7c7",
+    "thread_id": "1a278c4a00ebc7c7"
+  }
+}
