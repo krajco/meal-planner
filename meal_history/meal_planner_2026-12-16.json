@@ -1,0 +1,83 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-16",
+  "history_check": {
+    "status": "partial",
+    "sources": [
+      "Gmail sent newsletters 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-13",
+      "GitHub meal_history/meal_planner_2026-12-13.json",
+      "GitHub meal_history/meal_planner_2026-12-14.json",
+      "GitHub meal_history/meal_planner_2026-12-15.json"
+    ],
+    "note": "Úplný 30-dňový archív nie je dostupný. Kontrola je čiastočná."
+  },
+  "recipes": [
+    {
+      "name": "Kuracie stehná s feniklom, pomarančom a perlovým kuskusom",
+      "meal_type": "Mäsový obed",
+      "servings": 5,
+      "main_ingredients": [
+        "kuracie stehná",
+        "fenikel",
+        "pomaranč",
+        "perlový kuskus",
+        "olivy"
+      ],
+      "cuisine": "Stredomorská",
+      "technique": "pečenie na jednom plechu a varenie kuskusu"
+    },
+    {
+      "name": "Cuketovo-kukuričné placky s kôprovým jogurtom",
+      "meal_type": "Vegetariánske jedlo",
+      "servings": 5,
+      "main_ingredients": [
+        "cuketa",
+        "kukurica",
+        "feta",
+        "jogurt",
+        "kôpor"
+      ],
+      "cuisine": "Stredoeurópsky domáci štýl",
+      "technique": "strúhanie a panvicové opekanie"
+    },
+    {
+      "name": "Pečené papriky plnené ryžou, paradajkami a údeným syrom",
+      "meal_type": "Vegetariánske jedlo",
+      "servings": 5,
+      "main_ingredients": [
+        "paprika",
+        "ryža",
+        "passata",
+        "paradajky",
+        "údený syr"
+      ],
+      "cuisine": "Stredomorský domáci štýl",
+      "technique": "plnenie a zapekanie"
+    },
+    {
+      "name": "Citrónovo-makový jogurtový koláč",
+      "meal_type": "Dezert",
+      "servings": 10,
+      "main_ingredients": [
+        "citrón",
+        "mak",
+        "jogurt",
+        "vajcia",
+        "múka"
+      ],
+      "cuisine": "Európska domáca kuchyňa",
+      "technique": "pečenie treného cesta"
+    }
+  ],
+  "pricing_note": "Orientačné neoverené odhady; spotrebované suroviny približne 36,69 €, celé balenia približne 62–79 €. Porovnateľné košíky Lidl/Tesco/BILLA neboli overené.",
+  "wolt_note": "V ingredienciách sú všeobecné odkazy na Wolt BILLA Saratovská ako navigácia na vyhľadanie; nejde o produktové URL, ceny ani dostupnosť neboli potvrdené.",
+  "email": {
+    "to": [
+      "patokrajc@gmail.com"
+    ],
+    "subject": "🌿 Denné recepty a nákupný plán – 16. 12. 2026",
+    "sent": true,
+    "gmail_message_id": "1a27e0bca51ad728",
+    "thread_id": "1a27e0bca51ad728"
+  }
+}
