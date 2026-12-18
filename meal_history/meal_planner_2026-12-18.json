@@ -1,0 +1,79 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-18",
+  "history_check": {
+    "status": "partial",
+    "sources": [
+      "Gmail sent newsletters: 2026-11-25, 2026-12-01, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-17",
+      "GitHub meal_history/meal_planner_2026-12-13.json through meal_planner_2026-12-17.json (available files)"
+    ],
+    "note": "Kontrola je čiastočná; nebol dostupný úplný 30-dňový archív všetkých e-mailov a behov."
+  },
+  "recipes": [
+    {
+      "name": "Hovädzie stir-fry s brokolicou, zázvorom a sezamovou ryžou",
+      "meal_type": "Mäsový obed",
+      "servings": 5,
+      "main_ingredients": [
+        "hovädzie mäso",
+        "brokolica",
+        "jazmínová ryža",
+        "zázvor",
+        "sójová omáčka"
+      ],
+      "cuisine": "Východoázijský štýl",
+      "technique": "prudké opekanie na woku/panvici a rýchle restovanie"
+    },
+    {
+      "name": "Turecký menemen s fetou a teplým chlebom",
+      "meal_type": "Vegetariánske jedlo",
+      "servings": 5,
+      "main_ingredients": [
+        "vajcia",
+        "paradajky",
+        "červená paprika",
+        "feta"
+      ],
+      "cuisine": "Turecká",
+      "technique": "dusenie zeleninovej omáčky a príprava vajec na panvici"
+    },
+    {
+      "name": "Zapekané bataty s čiernou fazuľou, kukuricou a paradajkovou salsou",
+      "meal_type": "Vegetariánske jedlo",
+      "servings": 5,
+      "main_ingredients": [
+        "bataty",
+        "čierna fazuľa",
+        "kukurica",
+        "cheddar"
+      ],
+      "cuisine": "Mexicky inšpirovaná",
+      "technique": "pečenie batatov a krátke zapekanie plnky"
+    },
+    {
+      "name": "Turecká krupicová halva s hrozienkami a pistáciami",
+      "meal_type": "Vegetariánsky dezert",
+      "servings": 6,
+      "main_ingredients": [
+        "krupica",
+        "maslo",
+        "mlieko",
+        "hrozienka",
+        "pistácie"
+      ],
+      "cuisine": "Turecká",
+      "technique": "opekanie krupice na masle a zaliatie mliečnym sirupom"
+    }
+  ],
+  "pricing_note": "Orientačné neoverené odhady: spotrebované suroviny spolu približne 37,32 €, nákup celých potrebných balení približne 77,25 €. Aktuálne porovnateľné košíky Lidl/Tesco/BILLA neboli overené.",
+  "wolt_note": "Pri každej z 49 ingrediencií je vložený odkaz na lokálnu kategóriu potravín Wolt pre Dúbravku s presným hľadaným výrazom. Nejde o produktové URL; individuálne produkty, ceny a dostupnosť neboli overené.",
+  "email": {
+    "to": [
+      "patokrajc@gmail.com"
+    ],
+    "subject": "🌿 Denné recepty a nákupný plán – 18. 12. 2026",
+    "sent": true,
+    "gmail_message_id": "1a288408256ba5f8",
+    "thread_id": "1a288408256ba5f8"
+  }
+}
